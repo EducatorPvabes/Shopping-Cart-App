@@ -1,0 +1,20 @@
+{
+  "name": "shopping-cart-backend",
+  "version": "1.0.0",
+  "description": "Express backend for React Shopping Cart app using dummyjson.com API",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
